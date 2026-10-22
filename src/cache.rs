@@ -402,4 +402,15 @@ mod tests {
                 .into_owned()]
         );
     }
+
+    #[test]
+    fn entries_are_keyed_on_the_hk_version() {
+        let builder = CacheManagerBuilder::new("entry.json");
+        let mut other = builder.clone();
+        other
+            .cache_keys
+            .retain(|key| key != env!("CARGO_PKG_VERSION"));
+
+        assert_ne!(builder.cache_key(), other.cache_key());
+    }
 }
