@@ -1,5 +1,4 @@
 use once_cell::sync::OnceCell;
-use std::fs::File;
 use std::io::Write;
 use std::path::{Path, PathBuf};
 use std::time::Duration;
@@ -182,13 +181,17 @@ where
         Ok(val)
     }
 
+    /// hk processes that run at once (a pre-commit and a pre-push hook, agents
+    /// working in parallel) share cache entries. An entry is written to a
+    /// temporary file and renamed into place, so a reader sees all of the old
+    /// entry or all of the new one, never a truncated file.
     pub fn write(&self, val: &T) -> Result<()> {
         tracing::info!(path = %self.cache_file_path.display(), "cache.write");
-        if let Some(parent) = self.cache_file_path.parent() {
-            xx::file::create_dir_all(parent)?;
-        }
-        let mut f = File::create(&self.cache_file_path)?;
+        let parent = self.cache_file_path.parent().unwrap_or(Path::new("."));
+        xx::file::create_dir_all(parent)?;
+        let mut f = tempfile::NamedTempFile::new_in(parent)?;
         f.write_all(&serde_json::to_vec(val)?)?;
+        f.persist(&self.cache_file_path)?;
         Ok(())
     }
 
@@ -293,5 +296,22 @@ mod tests {
             builder(&a).build::<u8>().cache_file_path,
             builder(&b).build::<u8>().cache_file_path
         );
+    }
+
+    #[test]
+    fn a_reader_never_sees_a_partly_written_entry() {
+        let cache = CacheManagerBuilder::new(env::HK_CACHE_DIR.join("atomic-write-test.json"))
+            .build::<Vec<u32>>();
+        let val: Vec<u32> = (0..200_000).collect();
+        cache.write(&val).unwrap();
+
+        let writer = {
+            let (cache, val) = (cache.clone(), val.clone());
+            std::thread::spawn(move || (0..50).for_each(|_| cache.write(&val).unwrap()))
+        };
+        while !writer.is_finished() {
+            assert_eq!(cache.parse().unwrap(), val);
+        }
+        writer.join().unwrap();
     }
 }
