@@ -1,6 +1,12 @@
 # Changelog
 
-## [2.8.1](https://github.com/jdx/hk/compare/v2.8.0..v2.8.1) - 2026-10-22
+## [2.8.2](https://github.com/jdx/hk/compare/v2.8.1..v2.8.2) - 2026-10-23
+
+### 📦️ Dependency Updates
+
+- update jdx crates by [@renovate[bot]](https://github.com/renovate[bot]) in [#1751](https://github.com/jdx/hk/pull/1751)
+
+## [2.8.1](https://github.com/jdx/hk/compare/v2.8.0..v2.8.1) - 2026-10-23
 
 ### 🐛 Bug Fixes
 
