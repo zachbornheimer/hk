@@ -13,8 +13,8 @@ Builtins be the standing crew who come with the ship: reusable Pkl step definiti
 ## Muster a builtin {#use-a-builtin}
 
 ```pkl
-amends "package://github.com/jdx/hk/releases/download/v2.11.1/hk@2.11.1#/Config.pkl"
-import "package://github.com/jdx/hk/releases/download/v2.11.1/hk@2.11.1#/Builtins.pkl"
+amends "package://github.com/jdx/hk/releases/download/v2.11.2/hk@2.11.2#/Config.pkl"
+import "package://github.com/jdx/hk/releases/download/v2.11.2/hk@2.11.2#/Builtins.pkl"
 
 hooks {
   ["check"] {

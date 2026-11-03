@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.11.2](https://github.com/jdx/hk/compare/v2.11.1..v2.11.2) - 2026-11-03
+
+### 🔍 Other Changes
+
+- release weekly instead of daily by [@jdx](https://github.com/jdx) in [#1811](https://github.com/jdx/hk/pull/1811)
+
+### 📦️ Dependency Updates
+
+- update rust crate usage-rs to v7.2.0 by [@renovate[bot]](https://github.com/renovate[bot]) in [#1810](https://github.com/jdx/hk/pull/1810)
+
 ## [2.11.1](https://github.com/jdx/hk/compare/v2.11.0..v2.11.1) - 2026-11-03
 
 ### 🐛 Bug Fixes
