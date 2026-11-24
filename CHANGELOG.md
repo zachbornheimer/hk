@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.14.1](https://github.com/jdx/hk/compare/v2.14.0..v2.14.1) - 2026-11-24
+
+### 📦️ Dependency Updates
+
+- update dependency jouet to v0.0.5 by [@renovate[bot]](https://github.com/renovate[bot]) in [#1900](https://github.com/jdx/hk/pull/1900)
+- update embarkstudios/cargo-deny-action action to v2.1.2 by [@renovate[bot]](https://github.com/renovate[bot]) in [#1901](https://github.com/jdx/hk/pull/1901)
+- lock file maintenance by [@renovate[bot]](https://github.com/renovate[bot]) in [#1902](https://github.com/jdx/hk/pull/1902)
+- update dependency communique to latest by [@renovate[bot]](https://github.com/renovate[bot]) in [#1905](https://github.com/jdx/hk/pull/1905)
+- lock file maintenance by [@renovate[bot]](https://github.com/renovate[bot]) in [#1906](https://github.com/jdx/hk/pull/1906)
+- lock file maintenance by [@renovate[bot]](https://github.com/renovate[bot]) in [#1907](https://github.com/jdx/hk/pull/1907)
+
 ## [2.14.0](https://github.com/jdx/hk/compare/v2.13.0..v2.14.0) - 2026-11-23
 
 ### 🚀 Features
@@ -9,6 +20,7 @@
 - **(builtins)** add bun_fmt formatter by [@jdx](https://github.com/jdx) in [#1870](https://github.com/jdx/hk/pull/1870)
 - **(builtins)** add scan = "staged" option to betterleaks by [@jdx](https://github.com/jdx) in [#1878](https://github.com/jdx/hk/pull/1878)
 - **(builtins)** scan every pushed commit for secrets with scan = "commits" by [@jdx](https://github.com/jdx) in [#1880](https://github.com/jdx/hk/pull/1880)
+- **(builtins)** add keep_sorted, cspell and cspell_commit_message builtins by [@jdx](https://github.com/jdx) in [#1898](https://github.com/jdx/hk/pull/1898)
 - **(step)** add recheck_after_fix to rerun checks a later fix changed by [@jdx](https://github.com/jdx) in [#1891](https://github.com/jdx/hk/pull/1891)
 
 ### 🐛 Bug Fixes
