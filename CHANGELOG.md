@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.19.0](https://github.com/jdx/hk/compare/v2.18.0..v2.19.0) - 2026-12-19
+
+### 🚀 Features
+
+- **(builtins)** check header length and body blank line in check_conventional_commit by [@jdx](https://github.com/jdx) in [#2102](https://github.com/jdx/hk/pull/2102)
+- **(run)** run commit-msg for each commit in a --from-ref range by [@jdx](https://github.com/jdx) in [#2105](https://github.com/jdx/hk/pull/2105)
+
+### 🛡️ Security
+
+- shard the macOS libgit2 bats run across two runners by [@jdx](https://github.com/jdx) in [#2103](https://github.com/jdx/hk/pull/2103)
+
+### 🔍 Other Changes
+
+- set minimum_release_age = "0s" for arbitre by [@jdx](https://github.com/jdx) in [#2098](https://github.com/jdx/hk/pull/2098)
+
+### 📦️ Dependency Updates
+
+- bump mbx to 2.4.0 by [@jdx](https://github.com/jdx) in [#2100](https://github.com/jdx/hk/pull/2100)
+
 ## [2.18.0](https://github.com/jdx/hk/compare/v2.17.0..v2.18.0) - 2026-12-18
 
 ### 🚀 Features
