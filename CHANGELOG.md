@@ -1,5 +1,45 @@
 # Changelog
 
+## [2.19.0](https://github.com/jdx/hk/compare/v2.18.0..v2.19.0) - 2026-12-23
+
+### 🚀 Features
+
+- **(builtins)** check header length and body blank line in check_conventional_commit by [@jdx](https://github.com/jdx) in [#2102](https://github.com/jdx/hk/pull/2102)
+- **(builtins)** add bun_lint linter by [@jdx](https://github.com/jdx) in [#2110](https://github.com/jdx/hk/pull/2110)
+- **(run)** run commit-msg for each commit in a --from-ref range by [@jdx](https://github.com/jdx) in [#2105](https://github.com/jdx/hk/pull/2105)
+
+### 🐛 Bug Fixes
+
+- **(config)** re-evaluate hk.pkl when files loaded with read() change by [@jdx](https://github.com/jdx) in [#2118](https://github.com/jdx/hk/pull/2118)
+- **(run)** don't abort when git pushes over SSH and output is large by [@jdx](https://github.com/jdx) in [#2124](https://github.com/jdx/hk/pull/2124)
+- **(stash)** warn when unstaged config changes affect a stashing run by [@jdx](https://github.com/jdx) in [#2111](https://github.com/jdx/hk/pull/2111)
+- **(step)** use each workspace's mise tools under HK_MISE by [@jdx](https://github.com/jdx) in [#2117](https://github.com/jdx/hk/pull/2117)
+
+### 📚 Documentation
+
+- refresh competitor benchmark for v2.18.0 by [@jdx](https://github.com/jdx) in [#2123](https://github.com/jdx/hk/pull/2123)
+
+### 🛡️ Security
+
+- shard the macOS libgit2 bats run across two runners by [@jdx](https://github.com/jdx) in [#2103](https://github.com/jdx/hk/pull/2103)
+- ask for a 👍 instead of a comment on other people's reports by [@jdx](https://github.com/jdx) in [#2126](https://github.com/jdx/hk/pull/2126)
+
+### 🔍 Other Changes
+
+- set minimum_release_age = "0s" for arbitre by [@jdx](https://github.com/jdx) in [#2098](https://github.com/jdx/hk/pull/2098)
+- ask for a 👍 instead of a write-up in fix comments by [@jdx](https://github.com/jdx) in [#2125](https://github.com/jdx/hk/pull/2125)
+
+### 📦️ Dependency Updates
+
+- bump mbx to 2.4.0 by [@jdx](https://github.com/jdx) in [#2100](https://github.com/jdx/hk/pull/2100)
+- update jdx crates by [@renovate[bot]](https://github.com/renovate[bot]) in [#2112](https://github.com/jdx/hk/pull/2112)
+- lock file maintenance by [@renovate[bot]](https://github.com/renovate[bot]) in [#2116](https://github.com/jdx/hk/pull/2116)
+- update github actions by [@renovate[bot]](https://github.com/renovate[bot]) in [#2114](https://github.com/jdx/hk/pull/2114)
+- update mise tools by [@renovate[bot]](https://github.com/renovate[bot]) in [#2113](https://github.com/jdx/hk/pull/2113)
+- update rust crates by [@renovate[bot]](https://github.com/renovate[bot]) in [#2115](https://github.com/jdx/hk/pull/2115)
+- update rust crate pklr to v7.1.0 by [@renovate[bot]](https://github.com/renovate[bot]) in [#2119](https://github.com/jdx/hk/pull/2119)
+- update git2 to 0.22 for RUSTSEC-2026-0706 by [@jdx](https://github.com/jdx) in [#2120](https://github.com/jdx/hk/pull/2120)
+
 ## [2.18.0](https://github.com/jdx/hk/compare/v2.17.0..v2.18.0) - 2026-12-18
 
 ### 🚀 Features
