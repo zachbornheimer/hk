@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.19.1](https://github.com/jdx/hk/compare/v2.19.0..v2.19.1) - 2026-12-28
+
+### 🐛 Bug Fixes
+
+- **(builtins)** pass ox_lint when oxlint ignores every file by [@jdx](https://github.com/jdx) in [#2155](https://github.com/jdx/hk/pull/2155)
+- **(step)** check files that start with a private key in text steps by [@jdx](https://github.com/jdx) in [#2150](https://github.com/jdx/hk/pull/2150)
+- **(step)** check files when one is named like an option, such as --help by [@jdx](https://github.com/jdx) in [#2152](https://github.com/jdx/hk/pull/2152)
+
+### 🔍 Other Changes
+
+- **(release)** install only the tools each release job uses by [@jdx](https://github.com/jdx) in [#2145](https://github.com/jdx/hk/pull/2145)
+- cancel a pull request's perf measurement once it is merged or closed by [@jdx](https://github.com/jdx) in [#2148](https://github.com/jdx/hk/pull/2148)
+- compare instruction counts measured in the same environment by [@jdx](https://github.com/jdx) in [#2147](https://github.com/jdx/hk/pull/2147)
+
+### 📦️ Dependency Updates
+
+- update rust crate usage-rs to v7.8.0 by [@renovate[bot]](https://github.com/renovate[bot]) in [#2153](https://github.com/jdx/hk/pull/2153)
+
 ## [2.19.0](https://github.com/jdx/hk/compare/v2.18.0..v2.19.0) - 2026-12-25
 
 ### 🚀 Features
