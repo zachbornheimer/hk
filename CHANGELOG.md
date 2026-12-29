@@ -1,5 +1,36 @@
 # Changelog
 
+## [2.20.0](https://github.com/jdx/hk/compare/v2.19.0..v2.20.0) - 2026-12-29
+
+### 🚀 Features
+
+- **(step)** share cached check results between git worktrees by [@jdx](https://github.com/jdx) in [#2157](https://github.com/jdx/hk/pull/2157)
+
+### 🐛 Bug Fixes
+
+- **(builtins)** pass ox_lint when oxlint ignores every file by [@jdx](https://github.com/jdx) in [#2155](https://github.com/jdx/hk/pull/2155)
+- **(step)** check files that start with a private key in text steps by [@jdx](https://github.com/jdx) in [#2150](https://github.com/jdx/hk/pull/2150)
+- **(step)** check files when one is named like an option, such as --help by [@jdx](https://github.com/jdx) in [#2152](https://github.com/jdx/hk/pull/2152)
+
+### 🚜 Refactor
+
+- migrate from eyre to jdx-err by [@jdx](https://github.com/jdx) in [#2163](https://github.com/jdx/hk/pull/2163)
+
+### 🔍 Other Changes
+
+- **(release)** install only the tools each release job uses by [@jdx](https://github.com/jdx) in [#2145](https://github.com/jdx/hk/pull/2145)
+- cancel a pull request's perf measurement once it is merged or closed by [@jdx](https://github.com/jdx) in [#2148](https://github.com/jdx/hk/pull/2148)
+- compare instruction counts measured in the same environment by [@jdx](https://github.com/jdx) in [#2147](https://github.com/jdx/hk/pull/2147)
+
+### 📦️ Dependency Updates
+
+- update rust crate usage-rs to v7.8.0 by [@renovate[bot]](https://github.com/renovate[bot]) in [#2153](https://github.com/jdx/hk/pull/2153)
+- lock file maintenance by [@renovate[bot]](https://github.com/renovate[bot]) in [#2160](https://github.com/jdx/hk/pull/2160)
+- update github actions by [@renovate[bot]](https://github.com/renovate[bot]) in [#2158](https://github.com/jdx/hk/pull/2158)
+- lock file maintenance by [@renovate[bot]](https://github.com/renovate[bot]) in [#2161](https://github.com/jdx/hk/pull/2161)
+- update mise tools by [@renovate[bot]](https://github.com/renovate[bot]) in [#2159](https://github.com/jdx/hk/pull/2159)
+- lock file maintenance by [@renovate[bot]](https://github.com/renovate[bot]) in [#2162](https://github.com/jdx/hk/pull/2162)
+
 ## [2.19.0](https://github.com/jdx/hk/compare/v2.18.0..v2.19.0) - 2026-12-25
 
 ### 🚀 Features
